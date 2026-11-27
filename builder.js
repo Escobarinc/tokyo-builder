@@ -1423,6 +1423,9 @@ function initInput(){
     if(k==='f') focusSelected();
     if(k==='h') viewAll();
   });
+  // iPhone: after the keyboard closes Safari may leave the page shifted up (the top bar disappears) — put it back
+  document.addEventListener('focusout',()=>setTimeout(()=>window.scrollTo(0,0),60));
+  window.visualViewport?.addEventListener('resize',()=>{ if(!document.activeElement||document.activeElement===document.body) window.scrollTo(0,0); });
   $('pbOk').onclick=()=>{ if(!tool) return; commitPlacement(); if(tool&&tool.kind!=='tile') placeBar(false); };
   $('pbRot').onclick=()=>{ rotateBy(Math.PI/2); };
   $('pbEnd').onclick=()=>{ cancelTool(); };

@@ -2,7 +2,7 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tokyo Builder</title>
 <style>
 :root{--bg:#0d0f12;--panel:#15181d;--panel2:#1c2027;--line:#2b3039;--text:#f2f4f7;--muted:#9ba3af;--accent:#7dd3fc;--ok:#86efac;--warn:#fbbf24}
@@ -11,8 +11,8 @@
 header{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);background:#111419}
 header strong{letter-spacing:.08em;font-size:12px}.badge{padding:5px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:10px}.badge.ok{color:var(--ok)}
 aside{background:var(--panel);min-width:0;min-height:0;overflow:auto}.left{border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}.right{border-left:1px solid var(--line);padding:12px}
-.tools{padding:10px;border-bottom:1px solid var(--line);display:grid;gap:7px}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.tabs button{padding:7px 4px;font-size:11px}
+.tools{padding:10px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.tabs button{min-width:0;overflow:hidden;text-overflow:ellipsis}.tabs button{padding:7px 4px;font-size:11px}
 input,select,button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}button{cursor:pointer}button:hover{border-color:#4a5361}button.active{outline:1px solid var(--accent);color:var(--accent);background:#102133}button.primary{border-color:#3b82f6;background:#172554}
 #palette{flex:1;min-height:0;overflow:auto;padding:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:max-content;gap:6px;align-content:start}
 .card{border:1px solid var(--line);border-radius:8px;background:var(--panel2);cursor:pointer;overflow:hidden;display:flex;flex-direction:column}.card:hover{border-color:#4a5361}.card.active{outline:2px solid var(--accent)}
@@ -39,7 +39,13 @@ header button{white-space:nowrap}button.play{border-color:#16a34a;background:#05
   .house{grid-template-columns:64px 1fr}.house img{width:64px;height:64px}
   .actionbar{left:6px!important;right:6px;top:auto!important;bottom:6px;justify-content:space-between}.actionbar button{min-width:44px;min-height:48px;padding:6px 8px;font-size:14px}
   canvas{touch-action:none}
-  body.drawerMin #app{grid-template-rows:auto 1fr 24vh}
+  /* iPhone Safari: the app is pinned to the visible screen (dvh = without the browser bars), the page never scrolls away */
+  #app{position:fixed;inset:0;height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) 50vh;grid-template-rows:auto minmax(0,1fr) 50dvh}
+  body.drawerMin #app{grid-template-rows:auto minmax(0,1fr) 24vh;grid-template-rows:auto minmax(0,1fr) 24dvh}
+  aside.left{padding-bottom:env(safe-area-inset-bottom)}
+  .tools{padding:6px;gap:5px;min-width:0}aside.left,#palette{min-width:0;max-width:100vw}.tabs button{padding:9px 4px}
+  input,select{font-size:16px}                       /* 16px: iOS does not zoom in when you tap a field */
+  #partFilters{gap:5px}#partFilters input,#partFilters select{padding:6px 8px;min-width:0}#partFilters select{flex:1 1 40%!important}
   #playBtn{order:-3}#undoBtn{order:-2}#redoBtn{order:-1}header button{min-height:40px}
   .placebar{left:6px;right:6px;bottom:6px;justify-content:space-between}.placebar button{flex:1;min-height:52px;font-size:16px}
   .hud{bottom:auto;top:8px;left:8px;right:8px;max-width:none;font-size:13px}
@@ -57,7 +63,7 @@ button.mode{border-color:#a855f7;background:#2e1065;color:#e9d5ff;font-weight:70
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/DRACOLoader.js"></script>
-<script src="phase2-core.js?v=2w2"></script>
+<script src="phase2-core.js?v=2w3"></script>
 </head>
 <body>
 <div id="app">
@@ -104,7 +110,7 @@ button.mode{border-color:#a855f7;background:#2e1065;color:#e9d5ff;font-weight:70
   <div class="section muted" style="font-size:11px">3D model: Littlest Tokyo – Glen Fox (CC BY 4.0). Stavebnice z jeho dílů.</div>
 </aside>
 </div>
-<script src="builder.js?v=2w2"></script>
+<script src="builder.js?v=2w3"></script>
 <script>
 (()=>{ const o=new URLSearchParams(location.search).get('mode')==='original';
   document.getElementById('modeBtn').textContent=o?'🏗 Volné stavění':'🎓 Postav originál';
