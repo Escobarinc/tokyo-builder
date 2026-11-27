@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokyo Builder</title>
+<style>
+:root{--bg:#0d0f12;--panel:#15181d;--panel2:#1c2027;--line:#2b3039;--text:#f2f4f7;--muted:#9ba3af;--accent:#7dd3fc;--ok:#86efac;--warn:#fbbf24}
+*{box-sizing:border-box}input[type=color]{width:46px;height:30px;padding:2px;cursor:pointer}[hidden]{display:none!important}html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--text);font:13px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+#app{height:100%;display:grid;grid-template-columns:330px 1fr 280px;grid-template-rows:48px 1fr}
+header{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);background:#111419}
+header strong{letter-spacing:.08em;font-size:12px}.badge{padding:5px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:10px}.badge.ok{color:var(--ok)}
+aside{background:var(--panel);min-width:0;min-height:0;overflow:auto}.left{border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}.right{border-left:1px solid var(--line);padding:12px}
+.tools{padding:10px;border-bottom:1px solid var(--line);display:grid;gap:7px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.tabs button{padding:7px 4px;font-size:11px}
+input,select,button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}button{cursor:pointer}button:hover{border-color:#4a5361}button.active{outline:1px solid var(--accent);color:var(--accent);background:#102133}button.primary{border-color:#3b82f6;background:#172554}
+#palette{flex:1;min-height:0;overflow:auto;padding:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:max-content;gap:6px;align-content:start}
+.card{border:1px solid var(--line);border-radius:8px;background:var(--panel2);cursor:pointer;overflow:hidden;display:flex;flex-direction:column}.card:hover{border-color:#4a5361}.card.active{outline:2px solid var(--accent)}
+.card img{width:100%;height:auto;aspect-ratio:1/1;flex:0 0 auto;display:block;background:#b9dcd6}.card span{flex:0 0 auto;font-size:10px;padding:3px 5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.house{grid-column:1/-1;display:grid;grid-template-columns:96px 1fr;gap:8px;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--panel2)}.house img{width:96px;height:96px;border-radius:6px;background:#b9dcd6}.house .btns{display:flex;gap:5px;margin-top:6px}
+.viewport{position:relative;min-width:0;background:#b9dcd6}.viewport canvas{display:block;width:100%;height:100%}
+.hud{position:absolute;left:12px;bottom:12px;padding:8px 10px;border-radius:9px;background:rgba(13,15,18,.8);color:#e5e7eb;pointer-events:none;max-width:75%}
+h3{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.section{padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:12px}.keys kbd{font:11px ui-monospace,monospace;padding:1px 5px;border:1px solid var(--line);border-radius:4px;background:var(--panel2)}
+.row{display:flex;gap:6px;flex-wrap:wrap}.muted{color:var(--muted)}.warn{color:var(--warn)}.oktext{color:var(--ok)}
+header button{white-space:nowrap}button.play{border-color:#16a34a;background:#052e16;color:#bbf7d0;font-weight:700;min-width:96px}button.play.active{border-color:#dc2626;background:#450a0a;color:#fecaca;outline:none}#helpBtn{display:none}
+@media(max-width:1180px){#app{grid-template-columns:250px 1fr 230px}#palette{grid-template-columns:repeat(2,minmax(0,1fr))}.house{grid-template-columns:72px 1fr}.house img{width:72px;height:72px}}
+@media(max-width:980px){#app{grid-template-columns:230px 1fr}header .badge:not(#headStatus){display:none}header button{padding:6px 7px;font-size:12px}#helpBtn{display:inline-block}
+  aside.right{display:none;position:fixed;right:8px;top:54px;bottom:8px;width:270px;z-index:10;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  body.help aside.right{display:block}}
+.actionbar{position:absolute;z-index:6;display:flex;gap:6px;padding:6px;border-radius:12px;background:rgba(13,15,18,.88);box-shadow:0 6px 24px rgba(0,0,0,.35)}.actionbar button{min-width:44px;min-height:44px;font-size:15px}
+/* phone: scene on top, palette as a bottom drawer, header scrolls sideways; touch = 1 finger orbit, 2 fingers zoom/pan */
+@media(max-width:700px){
+  #app{grid-template-columns:1fr;grid-template-rows:auto 1fr 42vh}
+  header{overflow-x:auto;gap:6px;padding:6px}header strong,header .badge{display:none}
+  aside.left{grid-row:3;border-right:0;border-top:1px solid var(--line)}
+  main.viewport{grid-row:2}
+  #palette{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .house{grid-template-columns:64px 1fr}.house img{width:64px;height:64px}
+  .actionbar{left:6px!important;right:6px;top:auto!important;bottom:6px;justify-content:space-between}.actionbar button{min-width:44px;min-height:48px;padding:6px 8px;font-size:14px}
+  canvas{touch-action:none}
+  body.drawerMin #app{grid-template-rows:auto 1fr 24vh}
+  #playBtn{order:-3}#undoBtn{order:-2}#redoBtn{order:-1}header button{min-height:40px}
+  .placebar{left:6px;right:6px;bottom:6px;justify-content:space-between}.placebar button{flex:1;min-height:52px;font-size:16px}
+  .hud{bottom:auto;top:8px;left:8px;right:8px;max-width:none;font-size:13px}
+}
+.placebar{left:50%;bottom:12px;transform:none}
+.facadepop{position:absolute;z-index:7;left:50%;top:70px;transform:translateX(-50%);display:grid;grid-template-columns:repeat(6,44px);gap:6px;padding:8px;border-radius:12px;background:rgba(13,15,18,.92)}.facadepop button{width:44px;height:44px;border-radius:50%;border:2px solid #fff3}
+.origpanel{position:absolute;right:10px;top:10px;z-index:5;width:220px;display:grid;gap:6px;padding:8px;border-radius:12px;background:rgba(13,15,18,.88);font-size:12px}
+.origpanel img{width:100%;border-radius:8px;cursor:pointer}.origpanel img.big{position:fixed;inset:60px 40px auto auto;width:min(720px,80vw);z-index:20;box-shadow:0 10px 40px #000a}
+.origpanel .bar{height:8px;border-radius:4px;background:#2b3039;margin-top:4px;overflow:hidden}.origpanel .bar i{display:block;height:100%;background:#22c55e}
+button.mode{border-color:#a855f7;background:#2e1065;color:#e9d5ff;font-weight:700}
+@media(max-width:700px){.origpanel{width:150px;right:6px;top:6px}}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:rgba(13,15,18,.75);color:#fff;font-size:14px;z-index:5}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/DRACOLoader.js"></script>
+<script src="phase2-core.js?v=2w1"></script>
+</head>
+<body>
+<div id="app">
+<header>
+  <strong>TOKYO BUILDER</strong><span class="badge">celé Littlest Tokyo · 6 částí · 1569 dílů</span><span id="headStatus" class="badge">NAČÍTÁM</span>
+  <div style="flex:1"></div>
+  <button id="modeBtn" class="mode"></button><button id="playBtn" class="play" title="Mezerník">▶ PLAY</button><button id="newBtn" class="primary">＋ Nová čtvrť</button><button id="originalBtn" title="Složí původní Littlest Tokyo z dílů na původní místa">🏙 Původní Tokio</button><button id="vaclavBtn" title="Václavské náměstí v Praze postavené z dílů: tramvaje, zelený pás, muzeum">🏰 Václavské náměstí</button><button id="cityBtn" title="Velké město z tokijských dílů: 30 čtvrtí, 500 domů, 30 tratí, 60 tramvají">🌆 Město Tokio</button><button id="undoBtn" title="Ctrl+Z">↶ Zpět</button><button id="redoBtn" title="Ctrl+Shift+Z">↷ Znovu</button><button id="viewAllBtn" title="H">Celý pohled</button><button id="saveBtn">Uložit do souboru</button><button id="loadBtn">Načíst ze souboru</button><button id="helpBtn" title="Ovládání a vybraný objekt">?</button>
+  <input id="loadFile" type="file" accept=".json,application/json" hidden>
+</header>
+<aside class="left">
+  <div class="tools">
+    <div class="tabs"><button id="tabHouses" class="active">DOMY</button><button id="tabParts">DÍLY</button><button id="tabStreet">ULICE</button><button id="tabCustom">VLASTNÍ</button></div>
+    <div id="partFilters" class="row" hidden><input id="partSearch" type="search" placeholder="Hledat (např. světla, kočka, dům 1887…)" style="flex:1 1 100%"><select id="catFilter" style="flex:1"></select><select id="houseFilter" style="flex:1"></select></div>
+  </div>
+  <div id="palette"></div>
+</aside>
+<main class="viewport" id="viewport"><div id="actionBar" class="actionbar" hidden><button id="abMove" title="Přesunout (nebo chyť a táhni)">✥ Přesunout</button><button id="abCopy" title="Kopie – klikej kam chceš">⧉ Kopie</button><button id="abRot" title="Otočit o 90°">↻</button><button id="abMirror" title="Zrcadlit">⇋</button><button id="abFacade" title="Barva fasády">🎨</button><button id="abDel" title="Smazat">🗑</button><button id="abClose" title="Zavřít">✕</button></div><div id="placeBar" class="actionbar placebar" hidden><button id="pbOk" class="primary">✓ Položit</button><button id="pbRot">↻ Otočit</button><button id="pbEnd">✕ Konec</button></div><div id="facadePop" class="facadepop" hidden></div><div id="origPanel" class="origpanel" hidden><img id="origRef" alt="Předloha"><div id="origProgress"></div><div class="row"><button id="hintBtn" class="primary">💡 Další díl</button><button id="refToggle">Předloha ↕</button></div><label class="row" style="align-items:center"><input id="silToggle" type="checkbox" checked> modrá silueta (kam co patří)</label></div><div id="hud" class="hud">Načítám…</div><div id="loading">Načítám originální model a katalog dílů…</div></main>
+<aside class="right">
+  <div class="section"><h3>Ovládání</h3><div class="keys">
+    <kbd>1.</kbd><span>vlevo DOMY → Holý/Celý → klik na zem (u jiného domu se sám přicvakne)</span>
+    <kbd>VLASTNÍ</kbd><span>vlevo: navrhni svůj dům (tvar, rozměr, patra, barva, střecha) a polož ho</span>
+    <kbd>2.</kbd><span>vlevo DÍLY → díl → namiř na zeď → klik</span>
+    <kbd>3.</kbd><span>vlevo ULICE → Koleje (kreslí se rovně, zatáčka = uhni o celé pole) → 🚋 Položit tramvaj</span>
+    <kbd>🏙 Původní Tokio</kbd><span>nahoře: složí celé původní město z dílů, pak ho můžeš měnit</span>
+    <kbd>🌆 Město Tokio</kbd><span>nahoře: velké město jen z tokijských dílů – 30 čtvrtí, ~500 domů, 30 tratí, 60 tramvají</span>
+    <kbd>🏰 Václavské náměstí</kbd><span>nahoře: Praha z dílů – tramvajový okruh, zelený pás, domy, muzeum</span>
+    <kbd>▶ / mezerník</kbd><span>PLAY / STOP: tramvaj jede po kolejích, ptáci, postavička a další se hýbou</span>
+    <kbd>R</kbd><span>otočit o 90° (Q / E o 15°)</span>
+    <kbd>M</kbd><span>zrcadlit (panda na druhou stranu, čelem k tobě)</span>
+    <kbd>klik na scénu</kbd><span>vybrat položený dům / díl</span>
+    <kbd>G</kbd><span>přesunout vybraný (přilepí se k jiné ploše)</span>
+    <kbd>chyť a táhni</kbd><span>posun bez skoku, drží výšku</span>
+    <kbd>šipky</kbd><span>posun o kousek (Shift = víc), PageUp/PageDown = výš/níž</span>
+    <kbd>D</kbd><span>kopie vybraného (dům i s díly)</span>
+    <kbd>Del</kbd><span>smazat vybraný</span>
+    <kbd>F / H</kbd><span>zaměřit vybraný / celý pohled</span>
+    <kbd>Ctrl+Z / Ctrl+Shift+Z</kbd><span>zpět / znovu</span>
+    <kbd>Esc</kbd><span>konec pokládání / zrušit výběr</span>
+    <kbd>myš</kbd><span>tah = otáčet · kolečko = zoom · pravé = posun</span>
+  </div></div>
+  <div class="section"><h3>Mřížka</h3><label class="row" style="align-items:center"><input id="gridSnap" type="checkbox" checked> Domy na zemi zarovnat na mřížku (10)</label><label class="row" style="align-items:center;margin-top:6px"><input id="strictHouses" type="checkbox"> Domy se nesmí prolnout (jinak je můžeš zasunout do sebe jako v originále)</label></div>
+  <div class="section"><h3>Vybráno</h3><div id="selInfo" class="muted">Nic.</div><div class="row" style="margin-top:7px"><button id="rotBtn">Otočit</button><button id="mirrorBtn">Zrcadlit</button><button id="moveBtn">Přesunout</button><button id="dupBtn">Kopie</button><button id="focusBtn">Zaměřit</button><button id="delBtn">Smazat</button></div></div>
+  <div class="section"><h3>Čtvrť</h3><div id="sceneInfo" class="muted">—</div></div>
+  <div class="section muted" style="font-size:11px">3D model: Littlest Tokyo – Glen Fox (CC BY 4.0). Stavebnice z jeho dílů.</div>
+</aside>
+</div>
+<script src="builder.js?v=2w1"></script>
+<script>
+(()=>{ const o=new URLSearchParams(location.search).get('mode')==='original';
+  document.getElementById('modeBtn').textContent=o?'🏗 Volné stavění':'🎓 Postav originál';
+  if(o){ document.getElementById('origPanel').hidden=false; document.getElementById('originalBtn').hidden=true; document.getElementById('vaclavBtn').hidden=true; document.getElementById('cityBtn').hidden=true;
+    document.getElementById('newBtn').textContent='↺ Začít znovu'; document.title='Postav originál – Tokyo'; }
+})();
+</script>
+</body>
+</html>

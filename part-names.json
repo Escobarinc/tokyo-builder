@@ -1,0 +1,3699 @@
+{
+ "version": 1,
+ "by": "Claude (visual review qa/dn-*.png, 30. 10. 2026)",
+ "note": "representative asset id of a design → [Czech name, group override or null]",
+ "names": {
+  "ASSET_485": [
+   "Osvětlená výloha s policemi",
+   null
+  ],
+  "ASSET_096": [
+   "Výloha obchodu (interiér)",
+   null
+  ],
+  "ASSET_156": [
+   "Výloha se stromem (interiér)",
+   null
+  ],
+  "ASSET_191": [
+   "Tmavá výplň okna",
+   "misc"
+  ],
+  "ASSET_276": [
+   "Tmavá výplň okna",
+   "misc"
+  ],
+  "ASSET_1079": [
+   "Pult stánku se stříškou",
+   null
+  ],
+  "ASSET_275": [
+   "Dveře s okénkem a výlohou",
+   null
+  ],
+  "ASSET_166": [
+   "Dřevěná zárubeň dveří",
+   null
+  ],
+  "ASSET_307": [
+   "Dřevěná posuvná vrata",
+   null
+  ],
+  "ASSET_1080": [
+   "Vchod se dřevěným rámem",
+   null
+  ],
+  "ASSET_1036": [
+   "Okno dvojité hnědé",
+   null
+  ],
+  "ASSET_1141": [
+   "Plakát Happy kujira ve výloze",
+   "signs"
+  ],
+  "ASSET_1130": [
+   "Okno s mřížkou (žaluzie)",
+   null
+  ],
+  "ASSET_1131": [
+   "Okenní mřížka",
+   null
+  ],
+  "ASSET_1133": [
+   "Okno dvoukřídlé tmavé",
+   null
+  ],
+  "ASSET_1198": [
+   "Úzký tmavý pruh",
+   "misc"
+  ],
+  "ASSET_1235": [
+   "Rám okna černý",
+   null
+  ],
+  "ASSET_1149": [
+   "Úzké okno světlé",
+   null
+  ],
+  "ASSET_533": [
+   "Plachta 海洋 (zelená)",
+   "awnings"
+  ],
+  "ASSET_1090": [
+   "Tmavá výplň",
+   "misc"
+  ],
+  "ASSET_347": [
+   "Sklo dveří s nápisem",
+   null
+  ],
+  "ASSET_518": [
+   "Dřevěná budka s plakáty",
+   "big"
+  ],
+  "ASSET_1514": [
+   "Rohová lišta",
+   "misc"
+  ],
+  "ASSET_346": [
+   "Sklo dveří",
+   null
+  ],
+  "ASSET_536": [
+   "Sklo výlohy s plakátem",
+   null
+  ],
+  "ASSET_489": [
+   "Sklo výlohy s obrázky jídla",
+   null
+  ],
+  "ASSET_847": [
+   "Matné sklo světlé",
+   null
+  ],
+  "ASSET_850": [
+   "Matné sklo světlé",
+   null
+  ],
+  "ASSET_846": [
+   "Sklo zelené",
+   null
+  ],
+  "ASSET_890": [
+   "Sklo zelené",
+   null
+  ],
+  "ASSET_889": [
+   "Sklo zelené malé",
+   null
+  ],
+  "ASSET_656": [
+   "Tmavé sklo výlohy",
+   null
+  ],
+  "ASSET_848": [
+   "Velké zelené sklo",
+   null
+  ],
+  "ASSET_702": [
+   "Sklo s nápisy",
+   null
+  ],
+  "ASSET_721": [
+   "Sklo výlohy úzké",
+   null
+  ],
+  "ASSET_1212": [
+   "Velká cedule panda 興",
+   null
+  ],
+  "ASSET_873": [
+   "Lomená reklamní lišta",
+   null
+  ],
+  "ASSET_925": [
+   "Cedule 海洋 (střecha)",
+   null
+  ],
+  "ASSET_1463": [
+   "Billboard 戦い",
+   null
+  ],
+  "ASSET_993": [
+   "Kolo s terčem (cedule)",
+   null
+  ],
+  "ASSET_928": [
+   "Cedule bubble tea",
+   null
+  ],
+  "ASSET_916": [
+   "Girlanda vlaječek",
+   "lights"
+  ],
+  "ASSET_1180": [
+   "Cedule panda svislá",
+   null
+  ],
+  "ASSET_949": [
+   "Cedule 山の男",
+   null
+  ],
+  "ASSET_860": [
+   "Girlanda vlaječek",
+   "lights"
+  ],
+  "ASSET_1234": [
+   "Svislá růžová lišta",
+   null
+  ],
+  "ASSET_880": [
+   "Girlanda vlaječek",
+   "lights"
+  ],
+  "ASSET_878": [
+   "Cedule Mr. Bubbles",
+   null
+  ],
+  "ASSET_900": [
+   "Girlanda vlaječek",
+   "lights"
+  ],
+  "ASSET_1043": [
+   "Svislá cedule s nápisy",
+   null
+  ],
+  "ASSET_429": [
+   "Látkový závěs (noren)",
+   "awnings"
+  ],
+  "ASSET_936": [
+   "Svislá cedule おいしい魚",
+   null
+  ],
+  "ASSET_1154": [
+   "Tenká černá lišta",
+   "misc"
+  ],
+  "ASSET_1529": [
+   "Billboard s dívkou",
+   null
+  ],
+  "ASSET_861": [
+   "Tmavá cedule (zadní strana)",
+   "misc"
+  ],
+  "ASSET_609": [
+   "Prapor tempura (zelený)",
+   null
+  ],
+  "ASSET_620": [
+   "Prapor tempura (zelený)",
+   null
+  ],
+  "ASSET_990": [
+   "Rám billboardu",
+   "misc"
+  ],
+  "ASSET_1267": [
+   "Zadní strana cedule",
+   "misc"
+  ],
+  "ASSET_094": [
+   "Cedule 図書館 na stojanu",
+   null
+  ],
+  "ASSET_1240": [
+   "Zadní strana cedule",
+   "misc"
+  ],
+  "ASSET_927": [
+   "Cedule 海洋 (velká)",
+   null
+  ],
+  "ASSET_1001": [
+   "Cedule meloun na skateboardu",
+   null
+  ],
+  "ASSET_1145": [
+   "Zadní strana cedule",
+   "misc"
+  ],
+  "ASSET_1516": [
+   "Zlatá mince (cedule)",
+   null
+  ],
+  "ASSET_232": [
+   "Automat na nápoje (malý)",
+   "big"
+  ],
+  "ASSET_1308": [
+   "Zelená mince 1887",
+   null
+  ],
+  "ASSET_1020": [
+   "Cedule meloun (malá)",
+   null
+  ],
+  "ASSET_790": [
+   "Plakát Godzilla",
+   null
+  ],
+  "ASSET_1461": [
+   "Kulatá cedule kuře v misce",
+   null
+  ],
+  "ASSET_1319": [
+   "Cedule 寿司王",
+   null
+  ],
+  "ASSET_1084": [
+   "Cedule 寿司王",
+   null
+  ],
+  "ASSET_1069": [
+   "Kulatá cedule hora Fuji",
+   null
+  ],
+  "ASSET_1028": [
+   "Cedule kuře se šipkou",
+   null
+  ],
+  "ASSET_1274": [
+   "Cedule いせだ (malá)",
+   null
+  ],
+  "ASSET_1142": [
+   "Tabule (rám)",
+   null
+  ],
+  "ASSET_1146": [
+   "Svislá cedule 自宅 s torii",
+   null
+  ],
+  "ASSET_1140": [
+   "Tmavý panel",
+   "misc"
+  ],
+  "ASSET_1139": [
+   "Tmavý panel",
+   "misc"
+  ],
+  "ASSET_472": [
+   "Červená poštovní schránka na zeď",
+   "boxes"
+  ],
+  "ASSET_870": [
+   "Uliční cedule Fox St.",
+   null
+  ],
+  "ASSET_1143": [
+   "Tmavý panel",
+   "misc"
+  ],
+  "ASSET_599": [
+   "Svislá cedulka s nápisem",
+   null
+  ],
+  "ASSET_601": [
+   "Svislá modrá cedulka",
+   null
+  ],
+  "ASSET_1038": [
+   "Tmavá oválná cedule",
+   null
+  ],
+  "ASSET_1361": [
+   "Červená lomená lišta",
+   "misc"
+  ],
+  "ASSET_744": [
+   "Svislá žlutá cedulka",
+   null
+  ],
+  "ASSET_1211": [
+   "Hnědá kulatá cedule",
+   null
+  ],
+  "ASSET_1216": [
+   "Černý kruh (zadní strana)",
+   "misc"
+  ],
+  "ASSET_833": [
+   "Bílá cedulka",
+   null
+  ],
+  "ASSET_855": [
+   "Kulatá cedule kuře v misce",
+   null
+  ],
+  "ASSET_877": [
+   "Cedule いせだ",
+   null
+  ],
+  "ASSET_416": [
+   "Úzká tmavá cedule",
+   null
+  ],
+  "ASSET_1027": [
+   "Písmeno 蔵 (3D)",
+   null
+  ],
+  "ASSET_1067": [
+   "Držák cedule",
+   "misc"
+  ],
+  "ASSET_1032": [
+   "Písmeno 武 (3D)",
+   null
+  ],
+  "ASSET_491": [
+   "Rozvodná skříňka s bleskem",
+   "ac"
+  ],
+  "ASSET_1029": [
+   "Písmeno 田 (3D)",
+   null
+  ],
+  "ASSET_791": [
+   "Plakát s dívkou",
+   null
+  ],
+  "ASSET_874": [
+   "Růžový rámeček",
+   null
+  ],
+  "ASSET_1031": [
+   "Písmeno 野 (3D)",
+   null
+  ],
+  "ASSET_736": [
+   "Úzká červená cedulka",
+   null
+  ],
+  "ASSET_724": [
+   "Křídová tabule s menu",
+   null
+  ],
+  "ASSET_549": [
+   "Vějíř",
+   null
+  ],
+  "ASSET_803": [
+   "Značka zákaz přecházení",
+   null
+  ],
+  "ASSET_892": [
+   "Kulatá červená cedule",
+   null
+  ],
+  "ASSET_768": [
+   "Zlatá mince s nápisem",
+   null
+  ],
+  "ASSET_958": [
+   "Černá lišta",
+   "misc"
+  ],
+  "ASSET_1040": [
+   "Písmeno 武 (3D)",
+   null
+  ],
+  "ASSET_975": [
+   "Černá lišta",
+   "misc"
+  ],
+  "ASSET_1039": [
+   "Písmeno 田 (3D)",
+   null
+  ],
+  "ASSET_567": [
+   "Hnědý pás",
+   "misc"
+  ],
+  "ASSET_733": [
+   "Červená cedule s nápisem",
+   null
+  ],
+  "ASSET_1041": [
+   "Písmeno 野 (3D)",
+   null
+  ],
+  "ASSET_650": [
+   "Plakát GO! s fazolí",
+   null
+  ],
+  "ASSET_727": [
+   "Plakát s fazolí",
+   null
+  ],
+  "ASSET_871": [
+   "Písmeno (3D, ležící)",
+   null
+  ],
+  "ASSET_766": [
+   "Svislá žlutá cedulka",
+   null
+  ],
+  "ASSET_788": [
+   "Dopravní značka 50",
+   null
+  ],
+  "ASSET_658": [
+   "Kovová destička",
+   null
+  ],
+  "ASSET_757": [
+   "Cedulka おはよう!",
+   null
+  ],
+  "ASSET_787": [
+   "Červený kotouč (bok)",
+   "misc"
+  ],
+  "ASSET_840": [
+   "Červený kotouč (bok)",
+   "misc"
+  ],
+  "ASSET_1224": [
+   "Tmavý panel",
+   "misc"
+  ],
+  "ASSET_764": [
+   "Značka jednosměrka 一方通行",
+   null
+  ],
+  "ASSET_839": [
+   "Značka dej přednost (trojúhelník)",
+   null
+  ],
+  "ASSET_578": [
+   "Plakát MIME",
+   null
+  ],
+  "ASSET_786": [
+   "Dopravní značka 50 (malá)",
+   null
+  ],
+  "ASSET_761": [
+   "Plakát se sushi",
+   null
+  ],
+  "ASSET_627": [
+   "Plakát s melounem (paprsky)",
+   null
+  ],
+  "ASSET_708": [
+   "Modrá cedule se šipkou (bok)",
+   null
+  ],
+  "ASSET_511": [
+   "Červená cedule s nápisem",
+   null
+  ],
+  "ASSET_709": [
+   "Značka šipka vpravo",
+   null
+  ],
+  "ASSET_1042": [
+   "Písmeno 呆 (3D)",
+   null
+  ],
+  "ASSET_604": [
+   "Plakát s melounem (paprsky)",
+   null
+  ],
+  "ASSET_707": [
+   "Modrá cedule se šipkou (bok)",
+   null
+  ],
+  "ASSET_587": [
+   "Plakát Kawaii POP",
+   null
+  ],
+  "ASSET_1302": [
+   "Číslice 8 (3D)",
+   null
+  ],
+  "ASSET_869": [
+   "Dřevěný hranol (díl písmene)",
+   "misc"
+  ],
+  "ASSET_680": [
+   "Poštovní značka 〒",
+   null
+  ],
+  "ASSET_734": [
+   "Cedulka s nápisem (zelená)",
+   null
+  ],
+  "ASSET_1304": [
+   "Číslice 7 (3D)",
+   null
+  ],
+  "ASSET_1306": [
+   "Číslice 1 (3D)",
+   null
+  ],
+  "ASSET_881": [
+   "Růžové písmeno (3D)",
+   null
+  ],
+  "ASSET_868": [
+   "Dřevěné písmeno 一 (3D)",
+   null
+  ],
+  "ASSET_1219": [
+   "Dřevěné písmeno 上 (3D)",
+   null
+  ],
+  "ASSET_887": [
+   "Dřevěný díl písmene (3D)",
+   null
+  ],
+  "ASSET_617": [
+   "Plakát s melounem (paprsky)",
+   null
+  ],
+  "ASSET_1279": [
+   "Černé písmeno 掘 (3D)",
+   null
+  ],
+  "ASSET_634": [
+   "Cedule s vějířem (zelená)",
+   null
+  ],
+  "ASSET_1057": [
+   "Písmeno 呆 (3D)",
+   null
+  ],
+  "ASSET_669": [
+   "Rámeček písmene (3D)",
+   null
+  ],
+  "ASSET_1278": [
+   "Černé písmeno り (3D)",
+   null
+  ],
+  "ASSET_1151": [
+   "Černé písmeno 掘 (3D)",
+   null
+  ],
+  "ASSET_676": [
+   "Cedule s vějířem (zelená)",
+   null
+  ],
+  "ASSET_1204": [
+   "Dřevěné písmeno (3D)",
+   null
+  ],
+  "ASSET_1150": [
+   "Černé písmeno り (3D)",
+   null
+  ],
+  "ASSET_1281": [
+   "Černé písmeno つ (3D)",
+   null
+  ],
+  "ASSET_1188": [
+   "Dřevěná lišta písmene",
+   "misc"
+  ],
+  "ASSET_1187": [
+   "Dřevěná lišta písmene",
+   "misc"
+  ],
+  "ASSET_1164": [
+   "Dřevěné písmeno 一 (3D)",
+   null
+  ],
+  "ASSET_737": [
+   "Červená stříška cedule",
+   "awnings"
+  ],
+  "ASSET_1153": [
+   "Černé písmeno つ (3D)",
+   null
+  ],
+  "ASSET_882": [
+   "Růžové písmeno (3D)",
+   null
+  ],
+  "ASSET_879": [
+   "Růžové písmeno (3D)",
+   null
+  ],
+  "ASSET_710": [
+   "Závěsná cedulka 中天宮",
+   null
+  ],
+  "ASSET_812": [
+   "Růžový závěs s kytičkami",
+   "awnings"
+  ],
+  "ASSET_1170": [
+   "Černý pás písmene",
+   "misc"
+  ],
+  "ASSET_1158": [
+   "Dřevěné písmeno (3D)",
+   null
+  ],
+  "ASSET_577": [
+   "Plakát s červeným sluncem",
+   null
+  ],
+  "ASSET_1115": [
+   "Černá lišta písmene",
+   "misc"
+  ],
+  "ASSET_896": [
+   "Růžové písmeno (3D)",
+   null
+  ],
+  "ASSET_572": [
+   "Plakát růžovo-modrý",
+   null
+  ],
+  "ASSET_665": [
+   "Plakát růžovo-modrý",
+   null
+  ],
+  "ASSET_834": [
+   "Kovová hvězdička (dekorace)",
+   null
+  ],
+  "ASSET_894": [
+   "Růžové písmeno (3D)",
+   null
+  ],
+  "ASSET_858": [
+   "Kovová hvězdička (dekorace)",
+   null
+  ],
+  "ASSET_1351": [
+   "Stříška lampy",
+   "lights"
+  ],
+  "ASSET_1546": [
+   "Papírový lampion bílý",
+   null
+  ],
+  "ASSET_929": [
+   "Červený lampion",
+   null
+  ],
+  "ASSET_943": [
+   "Červený lampion",
+   null
+  ],
+  "ASSET_1021": [
+   "Konzole lampy s žárovkou",
+   null
+  ],
+  "ASSET_794": [
+   "Mléčné stínítko světla",
+   null
+  ],
+  "ASSET_862": [
+   "Pouliční lampa (hlava)",
+   null
+  ],
+  "ASSET_344": [
+   "Svítidlo nástěnné",
+   null
+  ],
+  "ASSET_937": [
+   "Červený lampion",
+   null
+  ],
+  "ASSET_807": [
+   "Malá lucerna",
+   null
+  ],
+  "ASSET_863": [
+   "Pouliční lampa černá",
+   null
+  ],
+  "ASSET_1262": [
+   "Stínítko lampy (klobouk)",
+   null
+  ],
+  "ASSET_1472": [
+   "Plechová stříška lampy",
+   null
+  ],
+  "ASSET_1470": [
+   "Plechová stříška lampy",
+   null
+  ],
+  "ASSET_1471": [
+   "Plechová stříška lampy",
+   null
+  ],
+  "ASSET_114": [
+   "Válcová lampa oranžová",
+   null
+  ],
+  "ASSET_836": [
+   "Fialová koule (Pokéball)",
+   "boxes"
+  ],
+  "ASSET_1557": [
+   "Červená koule (světlo)",
+   null
+  ],
+  "ASSET_611": [
+   "Červená lišta",
+   "misc"
+  ],
+  "ASSET_224": [
+   "Držák lampy zelený",
+   null
+  ],
+  "ASSET_1525": [
+   "Držák lampy zelený",
+   null
+  ],
+  "ASSET_1335": [
+   "Černé stínítko",
+   "misc"
+  ],
+  "ASSET_1337": [
+   "Bílé stínítko (válec)",
+   null
+  ],
+  "ASSET_1163": [
+   "Kulaté světlo mléčné",
+   null
+  ],
+  "ASSET_1333": [
+   "Kulaté světlo mléčné",
+   null
+  ],
+  "ASSET_1447": [
+   "Zářivka tyrkysová",
+   null
+  ],
+  "ASSET_495": [
+   "Zářivka tyrkysová",
+   null
+  ],
+  "ASSET_1160": [
+   "Kulaté světlo mléčné",
+   null
+  ],
+  "ASSET_774": [
+   "Válcové světlo bílé",
+   null
+  ],
+  "ASSET_867": [
+   "Dvířka měděná",
+   "windows"
+  ],
+  "ASSET_1148": [
+   "Klimatizace bílá (velká)",
+   null
+  ],
+  "ASSET_1233": [
+   "Větrací mřížka",
+   null
+  ],
+  "ASSET_1265": [
+   "Tmavý rámeček (displej)",
+   "misc"
+  ],
+  "ASSET_1323": [
+   "Klimatizace hnědá",
+   null
+  ],
+  "ASSET_325": [
+   "Bílý kvádr (skříňka)",
+   null
+  ],
+  "ASSET_1091": [
+   "Klimatizace s větrákem",
+   null
+  ],
+  "ASSET_1401": [
+   "Držák klimatizace",
+   null
+  ],
+  "ASSET_1400": [
+   "Držák klimatizace",
+   null
+  ],
+  "ASSET_1239": [
+   "Větrací žaluzie",
+   null
+  ],
+  "ASSET_504": [
+   "Rozvodná skříň s bleskem",
+   null
+  ],
+  "ASSET_1269": [
+   "Černý panel",
+   "misc"
+  ],
+  "ASSET_984": [
+   "Odsavač (digestoř)",
+   null
+  ],
+  "ASSET_1223": [
+   "Větrací otvor v rámu",
+   null
+  ],
+  "ASSET_1037": [
+   "Klimatizace hnědá",
+   null
+  ],
+  "ASSET_1259": [
+   "Odsavač kuchyně",
+   null
+  ],
+  "ASSET_1152": [
+   "Černý kruh",
+   "misc"
+  ],
+  "ASSET_809": [
+   "Modrá markýza (krabice)",
+   null
+  ],
+  "ASSET_897": [
+   "Pruhovaná markýza zelenobílá",
+   null
+  ],
+  "ASSET_886": [
+   "Stříška nad dveřmi (béžová)",
+   null
+  ],
+  "ASSET_155": [
+   "Stříška kovová",
+   null
+  ],
+  "ASSET_161": [
+   "Stříška růžová",
+   null
+  ],
+  "ASSET_139": [
+   "Červená stříška",
+   null
+  ],
+  "ASSET_732": [
+   "Šikmá stříška hnědá",
+   null
+  ],
+  "ASSET_136": [
+   "Červená stříška",
+   null
+  ],
+  "ASSET_1439": [
+   "Střešní deska",
+   "roof"
+  ],
+  "ASSET_1402": [
+   "Nádrž na vodu (bílá)",
+   null
+  ],
+  "ASSET_1521": [
+   "Střešní deska tmavá",
+   null
+  ],
+  "ASSET_1511": [
+   "Bílá deska na střechu",
+   null
+  ],
+  "ASSET_1562": [
+   "Anténa TV",
+   null
+  ],
+  "ASSET_1532": [
+   "Anténa (drát)",
+   null
+  ],
+  "ASSET_179": [
+   "Střešní deska tmavá",
+   null
+  ],
+  "ASSET_1466": [
+   "Anténa TV",
+   null
+  ],
+  "ASSET_1550": [
+   "Anténa TV",
+   null
+  ],
+  "ASSET_808": [
+   "Cedule ガシャポン",
+   "signs"
+  ],
+  "ASSET_1559": [
+   "Anténa TV velká",
+   null
+  ],
+  "ASSET_014": [
+   "Střešní deska tmavá",
+   null
+  ],
+  "ASSET_1536": [
+   "Anténa šikmá",
+   null
+  ],
+  "ASSET_201": [
+   "Kovová střešní deska",
+   null
+  ],
+  "ASSET_197": [
+   "Kovová deska světlá",
+   null
+  ],
+  "ASSET_1459": [
+   "Anténa TV velká",
+   null
+  ],
+  "ASSET_1547": [
+   "Anténa TV velká",
+   null
+  ],
+  "ASSET_010": [
+   "Okraj střechy (tmavý)",
+   null
+  ],
+  "ASSET_281": [
+   "Anténa paprsková",
+   null
+  ],
+  "ASSET_205": [
+   "Kovová střešní deska",
+   null
+  ],
+  "ASSET_200": [
+   "Kovová deska světlá",
+   null
+  ],
+  "ASSET_550": [
+   "Plechová střecha zaoblená",
+   null
+  ],
+  "ASSET_091": [
+   "Kovová střešní deska",
+   null
+  ],
+  "ASSET_227": [
+   "Anténa lomená",
+   null
+  ],
+  "ASSET_044": [
+   "Tenký drát",
+   "poles"
+  ],
+  "ASSET_1136": [
+   "Elektrický drát (prověšený)",
+   null
+  ],
+  "ASSET_1408": [
+   "Elektrický drát",
+   null
+  ],
+  "ASSET_003": [
+   "Svislý kabel na zdi",
+   null
+  ],
+  "ASSET_1411": [
+   "Elektrický drát",
+   null
+  ],
+  "ASSET_1135": [
+   "Elektrický drát",
+   null
+  ],
+  "ASSET_106": [
+   "Svislý kabel lomený",
+   null
+  ],
+  "ASSET_048": [
+   "Svislý kabel",
+   null
+  ],
+  "ASSET_202": [
+   "Tenká dřevěná tyč",
+   null
+  ],
+  "ASSET_073": [
+   "Elektrický drát dlouhý",
+   null
+  ],
+  "ASSET_008": [
+   "Svislý kabel lomený",
+   null
+  ],
+  "ASSET_185": [
+   "Svislý kabel lomený",
+   null
+  ],
+  "ASSET_184": [
+   "Svislý kabel",
+   null
+  ],
+  "ASSET_107": [
+   "Svislý kabel lomený",
+   null
+  ],
+  "ASSET_1085": [
+   "Okapový svod černý (silný)",
+   "pipes"
+  ],
+  "ASSET_866": [
+   "Okapový svod černý (silný)",
+   "pipes"
+  ],
+  "ASSET_343": [
+   "Svislá černá trubka",
+   "pipes"
+  ],
+  "ASSET_315": [
+   "Kabel lomený",
+   null
+  ],
+  "ASSET_1277": [
+   "Prověšený drát",
+   null
+  ],
+  "ASSET_1244": [
+   "Prověšený drát",
+   null
+  ],
+  "ASSET_883": [
+   "Okapový svod se spojkami",
+   "pipes"
+  ],
+  "ASSET_1083": [
+   "Kabel klikatý",
+   null
+  ],
+  "ASSET_1260": [
+   "Kabel po zdi",
+   null
+  ],
+  "ASSET_1017": [
+   "Kabel do tvaru U",
+   null
+  ],
+  "ASSET_1026": [
+   "Prověšený drát",
+   null
+  ],
+  "ASSET_1297": [
+   "Kabel přes roh",
+   null
+  ],
+  "ASSET_1016": [
+   "Kabel po zdi",
+   null
+  ],
+  "ASSET_903": [
+   "Kabel rovný",
+   null
+  ],
+  "ASSET_1261": [
+   "Kabel s ohybem",
+   null
+  ],
+  "ASSET_1059": [
+   "Prověšený drát",
+   null
+  ],
+  "ASSET_1487": [
+   "Okapový žlab",
+   "pipes"
+  ],
+  "ASSET_1022": [
+   "Okapový svod se zahnutím",
+   "pipes"
+  ],
+  "ASSET_920": [
+   "Kabel zvlněný",
+   null
+  ],
+  "ASSET_1088": [
+   "Kabel lomený dlouhý",
+   null
+  ],
+  "ASSET_930": [
+   "Kabel svislý se zahnutím",
+   null
+  ],
+  "ASSET_1273": [
+   "Kabel tvaru U",
+   null
+  ],
+  "ASSET_084": [
+   "Dřevěná tyč šikmá",
+   null
+  ],
+  "ASSET_024": [
+   "Dřevěná tyč",
+   null
+  ],
+  "ASSET_045": [
+   "Drát tenký dlouhý",
+   null
+  ],
+  "ASSET_1375": [
+   "Dřevěný sloupek",
+   null
+  ],
+  "ASSET_082": [
+   "Černá tyč svislá",
+   null
+  ],
+  "ASSET_1062": [
+   "Kabel šedý",
+   null
+  ],
+  "ASSET_972": [
+   "Kabel se zahnutím",
+   null
+  ],
+  "ASSET_789": [
+   "Svazek kabelů svislý",
+   null
+  ],
+  "ASSET_837": [
+   "Svazek kabelů svislý",
+   null
+  ],
+  "ASSET_1328": [
+   "Trubka klikatá",
+   null
+  ],
+  "ASSET_1030": [
+   "Kabel visící s háčkem",
+   "poles"
+  ],
+  "ASSET_1201": [
+   "Okapový svod (spodní díl)",
+   null
+  ],
+  "ASSET_001": [
+   "Šikmá trubka (vzpěra)",
+   null
+  ],
+  "ASSET_1492": [
+   "Růžová trubka lomená",
+   null
+  ],
+  "ASSET_1245": [
+   "Okapový žlab krátký",
+   null
+  ],
+  "ASSET_637": [
+   "Šikmá dřevěná tyč",
+   "poles"
+  ],
+  "ASSET_1320": [
+   "Okapový žlab",
+   null
+  ],
+  "ASSET_050": [
+   "Červená vycházková hůl (deštník)",
+   "boxes"
+  ],
+  "ASSET_1313": [
+   "Trubka s ohybem",
+   null
+  ],
+  "ASSET_100": [
+   "Dřevěný sloupek s hlavou",
+   "railing"
+  ],
+  "ASSET_801": [
+   "Tenká tyč vodorovná",
+   null
+  ],
+  "ASSET_262": [
+   "Okapový svod se zahnutím",
+   null
+  ],
+  "ASSET_938": [
+   "Šikmá trubka",
+   null
+  ],
+  "ASSET_1122": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1118": [
+   "Vodorovná trubka dlouhá",
+   null
+  ],
+  "ASSET_1124": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1120": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1121": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1484": [
+   "Okapový žlab široký",
+   null
+  ],
+  "ASSET_973": [
+   "Svislá tmavá trubka",
+   null
+  ],
+  "ASSET_1527": [
+   "Dřevěná lať tenká",
+   "misc"
+  ],
+  "ASSET_1127": [
+   "Tmavá tyčka vodorovná",
+   null
+  ],
+  "ASSET_1549": [
+   "Okapový žlab",
+   null
+  ],
+  "ASSET_086": [
+   "Svislá tenká tyč",
+   null
+  ],
+  "ASSET_1318": [
+   "Okapový žlab široký",
+   null
+  ],
+  "ASSET_020": [
+   "Okapový svod se zahnutím",
+   null
+  ],
+  "ASSET_021": [
+   "Okapový svod se zahnutím",
+   null
+  ],
+  "ASSET_1119": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1345": [
+   "Zahnutá červená trubka",
+   null
+  ],
+  "ASSET_1339": [
+   "Zahnutá červená trubka",
+   null
+  ],
+  "ASSET_1071": [
+   "Měděná trubka tenká",
+   null
+  ],
+  "ASSET_1460": [
+   "Dřevěná lať",
+   "misc"
+  ],
+  "ASSET_1166": [
+   "Černý sloupek",
+   "railing"
+  ],
+  "ASSET_306": [
+   "Hnědý sloupek",
+   "railing"
+  ],
+  "ASSET_118": [
+   "Šedá tyčka svislá",
+   null
+  ],
+  "ASSET_1494": [
+   "Svislá trubka lomená",
+   null
+  ],
+  "ASSET_1376": [
+   "Tmavý trámek",
+   "misc"
+  ],
+  "ASSET_782": [
+   "Šikmá trubka se zahnutím",
+   null
+  ],
+  "ASSET_300": [
+   "Šikmá dřevěná vzpěra",
+   "misc"
+  ],
+  "ASSET_299": [
+   "Šikmá dřevěná vzpěra",
+   "misc"
+  ],
+  "ASSET_1515": [
+   "Konzole tvaru L",
+   "misc"
+  ],
+  "ASSET_1485": [
+   "Šedá tyčka",
+   null
+  ],
+  "ASSET_1254": [
+   "Lomená trubka",
+   null
+  ],
+  "ASSET_212": [
+   "Lišta s háčky (věšák)",
+   "misc"
+  ],
+  "ASSET_1488": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_320": [
+   "Červená trubka krátká",
+   null
+  ],
+  "ASSET_1497": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_007": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_071": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1252": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_1298": [
+   "Konzole s vzpěrou",
+   "misc"
+  ],
+  "ASSET_582": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1284": [
+   "Zelená trubka lomená",
+   null
+  ],
+  "ASSET_1185": [
+   "Vodorovná trubka",
+   null
+  ],
+  "ASSET_1382": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1237": [
+   "Tenká lišta tmavá",
+   "misc"
+  ],
+  "ASSET_1354": [
+   "Tenká lišta tmavá",
+   "misc"
+  ],
+  "ASSET_1384": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1553": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1383": [
+   "Šedá tyčka mírně ohnutá",
+   null
+  ],
+  "ASSET_1486": [
+   "Šedá tyčka mírně ohnutá",
+   null
+  ],
+  "ASSET_252": [
+   "Kovový držák (konzole)",
+   "misc"
+  ],
+  "ASSET_1247": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_1205": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_1357": [
+   "Šikmý tmavý trám",
+   "misc"
+  ],
+  "ASSET_234": [
+   "Dřevěný sloupek",
+   "railing"
+  ],
+  "ASSET_1238": [
+   "Tenká lišta tmavá",
+   "misc"
+  ],
+  "ASSET_1068": [
+   "Černý válec (nádoba)",
+   "boxes"
+  ],
+  "ASSET_1214": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_1517": [
+   "Šikmý černý trám",
+   "misc"
+  ],
+  "ASSET_1177": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_907": [
+   "Zelená trubka zahnutá",
+   null
+  ],
+  "ASSET_1356": [
+   "Šikmý hnědý trám",
+   "misc"
+  ],
+  "ASSET_1215": [
+   "Tmavý trámek",
+   "misc"
+  ],
+  "ASSET_909": [
+   "Zelená trubka lomená",
+   null
+  ],
+  "ASSET_1423": [
+   "Tenká lišta šikmá",
+   "misc"
+  ],
+  "ASSET_904": [
+   "Tmavý trámek",
+   "misc"
+  ],
+  "ASSET_1196": [
+   "Šikmý černý trám",
+   "misc"
+  ],
+  "ASSET_397": [
+   "Červená trubka tvaru U",
+   null
+  ],
+  "ASSET_1415": [
+   "Dřevěná tyčka šikmá",
+   "misc"
+  ],
+  "ASSET_1315": [
+   "Svislý kovový držák",
+   "misc"
+  ],
+  "ASSET_1249": [
+   "Okapový žlab tmavý",
+   null
+  ],
+  "ASSET_905": [
+   "Tmavý trámek",
+   "misc"
+  ],
+  "ASSET_1123": [
+   "Krátká trubka modrošedá",
+   null
+  ],
+  "ASSET_918": [
+   "Měděná trubka krátká",
+   null
+  ],
+  "ASSET_1398": [
+   "Komín / roura tmavá (velká)",
+   "roof"
+  ],
+  "ASSET_959": [
+   "Okapový svod krátký",
+   null
+  ],
+  "ASSET_923": [
+   "Měděná trubka krátká",
+   null
+  ],
+  "ASSET_1228": [
+   "Okapový svod se šroubem",
+   null
+  ],
+  "ASSET_976": [
+   "Okapový svod krátký",
+   null
+  ],
+  "ASSET_1126": [
+   "Krátká trubka modrošedá",
+   null
+  ],
+  "ASSET_1236": [
+   "Šikmý okapový svod",
+   null
+  ],
+  "ASSET_459": [
+   "Kabel obloukem",
+   null
+  ],
+  "ASSET_1033": [
+   "Zelená trubka zahnutá",
+   null
+  ],
+  "ASSET_1403": [
+   "Šikmá kovová trubka",
+   null
+  ],
+  "ASSET_1086": [
+   "Šikmá šedá trubka",
+   null
+  ],
+  "ASSET_088": [
+   "Bambusový díl",
+   "plants"
+  ],
+  "ASSET_1182": [
+   "Bambusová tyčka",
+   "plants"
+  ],
+  "ASSET_1183": [
+   "Bambusová tyčka",
+   "plants"
+  ],
+  "ASSET_1490": [
+   "Bambusový díl",
+   "plants"
+  ],
+  "ASSET_1074": [
+   "Kovová spojka svodu",
+   null
+  ],
+  "ASSET_1438": [
+   "Krátká tyčka",
+   null
+  ],
+  "ASSET_1044": [
+   "Okapový svod s výtokem",
+   null
+  ],
+  "ASSET_1023": [
+   "Okapový svod s výtokem",
+   null
+  ],
+  "ASSET_414": [
+   "Červená trubka (kónická)",
+   null
+  ],
+  "ASSET_271": [
+   "Okapový svod s koncem",
+   null
+  ],
+  "ASSET_1064": [
+   "Krátká trubka tmavá",
+   null
+  ],
+  "ASSET_1232": [
+   "Okapový svod krátký",
+   null
+  ],
+  "ASSET_1089": [
+   "Plochý tmavý kvádr",
+   "misc"
+  ],
+  "ASSET_172": [
+   "Okapový svod esovitý",
+   null
+  ],
+  "ASSET_1202": [
+   "Plochá tmavá trubka",
+   null
+  ],
+  "ASSET_390": [
+   "Ohnutá červená trubka",
+   null
+  ],
+  "ASSET_705": [
+   "Okapový svod krátký",
+   null
+  ],
+  "ASSET_171": [
+   "Okapový svod s koncem",
+   null
+  ],
+  "ASSET_1509": [
+   "Roura tmavá široká",
+   "roof"
+  ],
+  "ASSET_1077": [
+   "Okapový svod šedý",
+   null
+  ],
+  "ASSET_1168": [
+   "Kovová spojka svodu",
+   null
+  ],
+  "ASSET_884": [
+   "Plochý tmavý trámek",
+   "misc"
+  ],
+  "ASSET_521": [
+   "Šikmá měděná trubka",
+   null
+  ],
+  "ASSET_1184": [
+   "Plochý tmavý kvádr",
+   "misc"
+  ],
+  "ASSET_1078": [
+   "Šestihranná roura (díl)",
+   null
+  ],
+  "ASSET_575": [
+   "Madlo zahnuté",
+   "railing"
+  ],
+  "ASSET_566": [
+   "Madlo zahnuté",
+   "railing"
+  ],
+  "ASSET_431": [
+   "Šikmá tmavá tyč",
+   null
+  ],
+  "ASSET_453": [
+   "Měděné koleno potrubí",
+   null
+  ],
+  "ASSET_819": [
+   "Červený šestihranný komínek",
+   "roof"
+  ],
+  "ASSET_1173": [
+   "Plochý tmavý kvádr",
+   "misc"
+  ],
+  "ASSET_1046": [
+   "Dřevěná lať svislá",
+   "misc"
+  ],
+  "ASSET_457": [
+   "Měděné koleno potrubí",
+   null
+  ],
+  "ASSET_1455": [
+   "Okapový svod tmavý",
+   null
+  ],
+  "ASSET_479": [
+   "Bílý sloupek s nápisem",
+   "signs"
+  ],
+  "ASSET_1417": [
+   "Šikmá trubka modrošedá",
+   null
+  ],
+  "ASSET_440": [
+   "Zahnutá tmavá trubka",
+   null
+  ],
+  "ASSET_441": [
+   "Zahnutá tmavá trubka",
+   null
+  ],
+  "ASSET_439": [
+   "Zahnutá tmavá trubka",
+   null
+  ],
+  "ASSET_1416": [
+   "Šikmá tmavá trubka",
+   null
+  ],
+  "ASSET_466": [
+   "Měděné koleno potrubí",
+   null
+  ],
+  "ASSET_843": [
+   "Šestihranná roura krátká",
+   null
+  ],
+  "ASSET_828": [
+   "Tenká černá tyčka",
+   null
+  ],
+  "ASSET_373": [
+   "Zelený oblouk (díl stříšky)",
+   "awnings"
+  ],
+  "ASSET_1531": [
+   "Zelený oblouk (díl stříšky)",
+   "awnings"
+  ],
+  "ASSET_712": [
+   "Zahnutá trubka (koleno)",
+   null
+  ],
+  "ASSET_825": [
+   "Černá tyčka",
+   null
+  ],
+  "ASSET_630": [
+   "Okapový svod s kolenem",
+   null
+  ],
+  "ASSET_1349": [
+   "Šestihranná roura (široká)",
+   null
+  ],
+  "ASSET_1087": [
+   "Kovové zábradlí nízké",
+   null
+  ],
+  "ASSET_1500": [
+   "Dřevěný plot",
+   null
+  ],
+  "ASSET_1501": [
+   "Dřevěný plot (díl)",
+   null
+  ],
+  "ASSET_1385": [
+   "Dřevěný plot vysoký",
+   null
+  ],
+  "ASSET_1003": [
+   "Červený sloupek tenký",
+   null
+  ],
+  "ASSET_1048": [
+   "Červený sloupek tenký",
+   null
+  ],
+  "ASSET_283": [
+   "Žlutý patník / zábradlí (oblouk)",
+   null
+  ],
+  "ASSET_899": [
+   "Černé zábradlí tvaru U",
+   null
+  ],
+  "ASSET_418": [
+   "Žlutá tyč zábradlí",
+   null
+  ],
+  "ASSET_268": [
+   "Žlutý patník / zábradlí (oblouk)",
+   null
+  ],
+  "ASSET_323": [
+   "Červená tyč zábradlí",
+   null
+  ],
+  "ASSET_902": [
+   "Pletivo (síť)",
+   null
+  ],
+  "ASSET_411": [
+   "Červené dekorativní zábradlí",
+   null
+  ],
+  "ASSET_408": [
+   "Červené dekorativní zábradlí",
+   null
+  ],
+  "ASSET_387": [
+   "Žlutá tyč zábradlí",
+   null
+  ],
+  "ASSET_151": [
+   "Červený sloupek (patník)",
+   null
+  ],
+  "ASSET_147": [
+   "Červený sloupek (patník)",
+   null
+  ],
+  "ASSET_154": [
+   "Kovové madlo",
+   null
+  ],
+  "ASSET_1093": [
+   "Hnědý sloupek",
+   null
+  ],
+  "ASSET_1329": [
+   "Tmavý sloupek kovový",
+   null
+  ],
+  "ASSET_706": [
+   "Bílé kvítky (drobné)",
+   "plants"
+  ],
+  "ASSET_934": [
+   "Truhlík béžový",
+   "pots"
+  ],
+  "ASSET_653": [
+   "Kulatý keř",
+   null
+  ],
+  "ASSET_372": [
+   "Živý plot (nízký)",
+   null
+  ],
+  "ASSET_130": [
+   "Truhlík bílý",
+   "pots"
+  ],
+  "ASSET_1520": [
+   "Živý plot (nízký)",
+   null
+  ],
+  "ASSET_334": [
+   "Živý plot (nízký)",
+   null
+  ],
+  "ASSET_394": [
+   "Zastřižený keř zelený",
+   null
+  ],
+  "ASSET_1505": [
+   "Truhlík bílý úzký",
+   "pots"
+  ],
+  "ASSET_125": [
+   "Truhlík bílý úzký",
+   "pots"
+  ],
+  "ASSET_1406": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_1523": [
+   "Zastřižený keř malý",
+   null
+  ],
+  "ASSET_369": [
+   "Zastřižený keř malý",
+   null
+  ],
+  "ASSET_719": [
+   "Kulatý zastřižený keř",
+   null
+  ],
+  "ASSET_1407": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_740": [
+   "Kulatý zastřižený keř",
+   null
+  ],
+  "ASSET_919": [
+   "Dřevěný truhlík",
+   "pots"
+  ],
+  "ASSET_274": [
+   "Truhlík s vlnkami (tmavý)",
+   "pots"
+  ],
+  "ASSET_1418": [
+   "Kapradí list velký",
+   "plants"
+  ],
+  "ASSET_1405": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_1371": [
+   "Hliněný květináč",
+   "pots"
+  ],
+  "ASSET_382": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_381": [
+   "Kapradí list tmavý",
+   "plants"
+  ],
+  "ASSET_384": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_385": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_456": [
+   "Bambusová tyčka",
+   "plants"
+  ],
+  "ASSET_265": [
+   "Zelený truhlík",
+   "pots"
+  ],
+  "ASSET_470": [
+   "Bambusová tyčka",
+   "plants"
+  ],
+  "ASSET_383": [
+   "Kapradí list",
+   "plants"
+  ],
+  "ASSET_663": [
+   "Sukulent (aloe)",
+   "plants"
+  ],
+  "ASSET_240": [
+   "Velký květináč cihlový",
+   "pots"
+  ],
+  "ASSET_266": [
+   "Zelený truhlík velký",
+   "pots"
+  ],
+  "ASSET_607": [
+   "Palmový trs (malý)",
+   "plants"
+  ],
+  "ASSET_433": [
+   "Větvička s růžovými květy",
+   "plants"
+  ],
+  "ASSET_391": [
+   "Kapradí list tmavý",
+   "plants"
+  ],
+  "ASSET_571": [
+   "Větvička sakury",
+   "plants"
+  ],
+  "ASSET_542": [
+   "Větvička sakury světlá",
+   "plants"
+  ],
+  "ASSET_407": [
+   "Větvička s růžovými květy",
+   "plants"
+  ],
+  "ASSET_413": [
+   "Kapradí list tmavý",
+   "plants"
+  ],
+  "ASSET_436": [
+   "Větvička s růžovými květy",
+   "plants"
+  ],
+  "ASSET_1014": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_964": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_458": [
+   "Bambusová tyčka",
+   null
+  ],
+  "ASSET_469": [
+   "Bambusová tyčka",
+   null
+  ],
+  "ASSET_375": [
+   "Kapradí list tmavý",
+   null
+  ],
+  "ASSET_374": [
+   "Kapradí list tmavý",
+   null
+  ],
+  "ASSET_799": [
+   "Trs listí",
+   null
+  ],
+  "ASSET_345": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_573": [
+   "Větvička sakury",
+   null
+  ],
+  "ASSET_947": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_532": [
+   "Trs listí",
+   null
+  ],
+  "ASSET_652": [
+   "Trs listí nízký",
+   null
+  ],
+  "ASSET_178": [
+   "Hliněný květináč hnědý",
+   "pots"
+  ],
+  "ASSET_559": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_677": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_576": [
+   "Mech / kámen zelený",
+   null
+  ],
+  "ASSET_769": [
+   "Trs listí vysoký",
+   null
+  ],
+  "ASSET_776": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_515": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_177": [
+   "Hliněný květináč velký",
+   "pots"
+  ],
+  "ASSET_701": [
+   "Trs listí",
+   null
+  ],
+  "ASSET_811": [
+   "Trs listí světlý",
+   null
+  ],
+  "ASSET_678": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_969": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_952": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_432": [
+   "Větvička s růžovými květy",
+   null
+  ],
+  "ASSET_954": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_570": [
+   "Větvička sakury",
+   null
+  ],
+  "ASSET_997": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_985": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_946": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_378": [
+   "Větvička s listím",
+   null
+  ],
+  "ASSET_543": [
+   "Podmiska / tácek",
+   "pots"
+  ],
+  "ASSET_956": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_239": [
+   "Hliněný květináč",
+   "pots"
+  ],
+  "ASSET_961": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_941": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_970": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_548": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_544": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_746": [
+   "Trs listí nízký",
+   null
+  ],
+  "ASSET_756": [
+   "Suchá větvička",
+   null
+  ],
+  "ASSET_1018": [
+   "Trs trávy nízký",
+   null
+  ],
+  "ASSET_950": [
+   "Pokojová kytka velká",
+   null
+  ],
+  "ASSET_821": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_981": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_977": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_994": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_967": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_739": [
+   "Trs listí",
+   null
+  ],
+  "ASSET_962": [
+   "Pokojová kytka velká",
+   null
+  ],
+  "ASSET_802": [
+   "Bílé květy (trs)",
+   null
+  ],
+  "ASSET_991": [
+   "Pokojová kytka malá",
+   null
+  ],
+  "ASSET_647": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_995": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_999": [
+   "Pokojová kytka (listy)",
+   null
+  ],
+  "ASSET_279": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_551": [
+   "Mech / kámen zelený",
+   null
+  ],
+  "ASSET_800": [
+   "Bílé květy",
+   null
+  ],
+  "ASSET_633": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_723": [
+   "Suchá větvička",
+   null
+  ],
+  "ASSET_830": [
+   "Bílé květy (malé)",
+   null
+  ],
+  "ASSET_1421": [
+   "Velký list",
+   null
+  ],
+  "ASSET_818": [
+   "Bílé květy (malé)",
+   null
+  ],
+  "ASSET_725": [
+   "Bílé květy (trs)",
+   null
+  ],
+  "ASSET_728": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_666": [
+   "Trs listí",
+   null
+  ],
+  "ASSET_679": [
+   "Šedé květy (sukulent)",
+   null
+  ],
+  "ASSET_767": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_745": [
+   "Bílé květy (trs)",
+   null
+  ],
+  "ASSET_486": [
+   "Zelený kulatý keřík",
+   null
+  ],
+  "ASSET_1422": [
+   "Velký tmavý list",
+   null
+  ],
+  "ASSET_716": [
+   "Suchá větvička",
+   null
+  ],
+  "ASSET_771": [
+   "Tmavý list",
+   null
+  ],
+  "ASSET_711": [
+   "Suchá větvička",
+   null
+  ],
+  "ASSET_487": [
+   "Trs listí světlý",
+   null
+  ],
+  "ASSET_717": [
+   "Trs trávy nízký",
+   null
+  ],
+  "ASSET_831": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_810": [
+   "Suché listí",
+   null
+  ],
+  "ASSET_481": [
+   "Zelený kulatý keřík",
+   null
+  ],
+  "ASSET_795": [
+   "Suché listí",
+   null
+  ],
+  "ASSET_760": [
+   "Bílé květy",
+   null
+  ],
+  "ASSET_720": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_805": [
+   "Tmavý trs listí",
+   null
+  ],
+  "ASSET_425": [
+   "Velký tmavý list",
+   null
+  ],
+  "ASSET_498": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_494": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_750": [
+   "Bílé květy (trs)",
+   null
+  ],
+  "ASSET_012": [
+   "Stéblo trávy",
+   null
+  ],
+  "ASSET_484": [
+   "Zelený kulatý keřík",
+   null
+  ],
+  "ASSET_424": [
+   "Velký tmavý list",
+   null
+  ],
+  "ASSET_426": [
+   "Velký tmavý list",
+   null
+  ],
+  "ASSET_011": [
+   "Stéblo trávy",
+   null
+  ],
+  "ASSET_004": [
+   "Trs trávy úzký",
+   null
+  ],
+  "ASSET_507": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_421": [
+   "Trs listí světlý",
+   null
+  ],
+  "ASSET_581": [
+   "Trs trávy",
+   null
+  ],
+  "ASSET_022": [
+   "Trs trávy úzký",
+   null
+  ],
+  "ASSET_422": [
+   "Velký tmavý list",
+   null
+  ],
+  "ASSET_005": [
+   "Trs trávy úzký",
+   null
+  ],
+  "ASSET_499": [
+   "Zelený kulatý keřík",
+   null
+  ],
+  "ASSET_009": [
+   "Stéblo trávy",
+   null
+  ],
+  "ASSET_1565": [
+   "Hnědý kámen",
+   "street"
+  ],
+  "ASSET_1563": [
+   "Hnědý kámen",
+   "street"
+  ],
+  "ASSET_068": [
+   "Stéblo trávy",
+   null
+  ],
+  "ASSET_488": [
+   "Lístky (drobné)",
+   null
+  ],
+  "ASSET_527": [
+   "Lístek",
+   null
+  ],
+  "ASSET_1534": [
+   "Miska s polévkou",
+   "food"
+  ],
+  "ASSET_530": [
+   "Lístek",
+   null
+  ],
+  "ASSET_654": [
+   "Lístek",
+   null
+  ],
+  "ASSET_704": [
+   "Lístek",
+   null
+  ],
+  "ASSET_640": [
+   "Lístek",
+   null
+  ],
+  "ASSET_537": [
+   "Lístek",
+   null
+  ],
+  "ASSET_420": [
+   "Drobný lístek",
+   null
+  ],
+  "ASSET_610": [
+   "Sushi s tuňákem (nigiri)",
+   null
+  ],
+  "ASSET_738": [
+   "Sushi s krevetou",
+   null
+  ],
+  "ASSET_1424": [
+   "Kamínek tmavý",
+   "street"
+  ],
+  "ASSET_204": [
+   "Šedý kbelík",
+   "boxes"
+  ],
+  "ASSET_348": [
+   "Láhev limonády",
+   null
+  ],
+  "ASSET_1072": [
+   "Talířek",
+   null
+  ],
+  "ASSET_838": [
+   "Hnědý kelímek",
+   null
+  ],
+  "ASSET_250": [
+   "Zelený odpadkový koš",
+   "boxes"
+  ],
+  "ASSET_296": [
+   "Zelená bota / holinka",
+   null
+  ],
+  "ASSET_228": [
+   "Kousek koláče",
+   null
+  ],
+  "ASSET_294": [
+   "Zelená bota / holinka",
+   null
+  ],
+  "ASSET_1117": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_293": [
+   "Zelená bota / holinka",
+   null
+  ],
+  "ASSET_1468": [
+   "Bílý kelímek",
+   null
+  ],
+  "ASSET_649": [
+   "Klobása / tyčinka",
+   null
+  ],
+  "ASSET_1108": [
+   "Černá šestihranná kostka",
+   "boxes"
+  ],
+  "ASSET_292": [
+   "Zelená bota / holinka",
+   null
+  ],
+  "ASSET_1452": [
+   "Čokoládový kousek",
+   null
+  ],
+  "ASSET_289": [
+   "Zelená bota / holinka",
+   null
+  ],
+  "ASSET_939": [
+   "Tmavá krabička",
+   "boxes"
+  ],
+  "ASSET_291": [
+   "Zelená skleněná láhev (kousek)",
+   null
+  ],
+  "ASSET_192": [
+   "Kousek koláče / sýra",
+   null
+  ],
+  "ASSET_1111": [
+   "Tmavá plechovka",
+   null
+  ],
+  "ASSET_1294": [
+   "Čokoládový kousek",
+   null
+  ],
+  "ASSET_1107": [
+   "Tmavá plechovka",
+   null
+  ],
+  "ASSET_1336": [
+   "Černý kruhový díl",
+   "misc"
+  ],
+  "ASSET_622": [
+   "Plyšová zelená figurka (onigiri)",
+   "boxes"
+  ],
+  "ASSET_552": [
+   "Sushi rolky (maki)",
+   null
+  ],
+  "ASSET_1464": [
+   "Hnědý kousek (kaštan)",
+   null
+  ],
+  "ASSET_111": [
+   "Kovový hrnec",
+   "boxes"
+  ],
+  "ASSET_631": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_1338": [
+   "Bílý kelímek (ležící)",
+   null
+  ],
+  "ASSET_330": [
+   "Kousek ryby (sashimi)",
+   null
+  ],
+  "ASSET_331": [
+   "Černá sponka / klip",
+   "misc"
+  ],
+  "ASSET_508": [
+   "Tmavá podložka",
+   "misc"
+  ],
+  "ASSET_196": [
+   "Kelímek s kávou (ležící)",
+   null
+  ],
+  "ASSET_522": [
+   "Dýmka",
+   "misc"
+  ],
+  "ASSET_1105": [
+   "Tmavá plechovka",
+   null
+  ],
+  "ASSET_329": [
+   "Kousek ryby (sashimi)",
+   null
+  ],
+  "ASSET_1440": [
+   "Černá tyčinka",
+   "misc"
+  ],
+  "ASSET_502": [
+   "Krabička s růžovým vzorem",
+   null
+  ],
+  "ASSET_893": [
+   "Dřevěná kladka / cívka",
+   "boxes"
+  ],
+  "ASSET_1171": [
+   "Tmavý kamínek",
+   "street"
+  ],
+  "ASSET_606": [
+   "Kelímek s kávou",
+   null
+  ],
+  "ASSET_482": [
+   "Hnědý drobek",
+   "misc"
+  ],
+  "ASSET_605": [
+   "Kelímek s kávou",
+   null
+  ],
+  "ASSET_303": [
+   "Plechovka červená",
+   null
+  ],
+  "ASSET_655": [
+   "Kaktus tmavý",
+   "plants"
+  ],
+  "ASSET_496": [
+   "Tyrkysová lišta (světlo)",
+   "lights"
+  ],
+  "ASSET_1169": [
+   "Bílý kamínek",
+   "street"
+  ],
+  "ASSET_302": [
+   "Plechovka červená",
+   null
+  ],
+  "ASSET_525": [
+   "Fialový kamínek",
+   "street"
+  ],
+  "ASSET_538": [
+   "Fialová kulička",
+   "misc"
+  ],
+  "ASSET_556": [
+   "Sushi s lososem",
+   null
+  ],
+  "ASSET_301": [
+   "Tmavá kostka (díl)",
+   "misc"
+  ],
+  "ASSET_528": [
+   "Fialová kulička",
+   "misc"
+  ],
+  "ASSET_616": [
+   "Hnědá kulička (mandarinka)",
+   null
+  ],
+  "ASSET_979": [
+   "Tmavá kulička",
+   "misc"
+  ],
+  "ASSET_168": [
+   "Fialový kámen",
+   "street"
+  ],
+  "ASSET_167": [
+   "Fialový kámen",
+   "street"
+  ],
+  "ASSET_175": [
+   "Fialová miska",
+   "boxes"
+  ],
+  "ASSET_1535": [
+   "Krabička s růžovým vzorem",
+   null
+  ],
+  "ASSET_1157": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_974": [
+   "Bílý kelímek (ležící)",
+   null
+  ],
+  "ASSET_982": [
+   "Bílý kelímek (ležící)",
+   null
+  ],
+  "ASSET_1275": [
+   "Tmavá kostka",
+   "misc"
+  ],
+  "ASSET_608": [
+   "Miska hnědá",
+   null
+  ],
+  "ASSET_921": [
+   "Černá helma / poklička",
+   "boxes"
+  ],
+  "ASSET_648": [
+   "Hák / klika",
+   "misc"
+  ],
+  "ASSET_336": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_1137": [
+   "Perla / bílá kulička",
+   "misc"
+  ],
+  "ASSET_713": [
+   "Tmavý váleček",
+   "misc"
+  ],
+  "ASSET_463": [
+   "Růžová kulička (bonbon)",
+   null
+  ],
+  "ASSET_1200": [
+   "Dřevěný soudek",
+   "boxes"
+  ],
+  "ASSET_749": [
+   "Tmavý držák",
+   "misc"
+  ],
+  "ASSET_574": [
+   "Tmavá tyčka",
+   "misc"
+  ],
+  "ASSET_694": [
+   "Černý kruhový díl",
+   "misc"
+  ],
+  "ASSET_131": [
+   "Růžová kulička (bonbon)",
+   null
+  ],
+  "ASSET_316": [
+   "Tenký hrot",
+   "misc"
+  ],
+  "ASSET_317": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_798": [
+   "Sklenice (zelená)",
+   null
+  ],
+  "ASSET_1156": [
+   "Tmavá krabička s páskem",
+   "boxes"
+  ],
+  "ASSET_169": [
+   "Tmavý hrnec",
+   "boxes"
+  ],
+  "ASSET_1159": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_404": [
+   "Zelená krabička s víkem",
+   "boxes"
+  ],
+  "ASSET_483": [
+   "Tmavý kus (díl)",
+   "misc"
+  ],
+  "ASSET_403": [
+   "Zelené krabičky",
+   "boxes"
+  ],
+  "ASSET_1350": [
+   "Šestihranný díl (stínítko)",
+   "misc"
+  ],
+  "ASSET_823": [
+   "Bílý šestihranný váleček",
+   "misc"
+  ],
+  "ASSET_682": [
+   "Zelený krystal / bonbon",
+   null
+  ],
+  "ASSET_588": [
+   "Tyrkysový krystal / bonbon",
+   null
+  ],
+  "ASSET_565": [
+   "Hnědý hrot (dřevo)",
+   "misc"
+  ],
+  "ASSET_1178": [
+   "Šestihranný díl (stínítko)",
+   "misc"
+  ],
+  "ASSET_674": [
+   "Ruličkový papírek",
+   "misc"
+  ],
+  "ASSET_600": [
+   "Hnědý prstenec",
+   "misc"
+  ],
+  "ASSET_988": [
+   "Šestihranný díl (stínítko)",
+   "misc"
+  ],
+  "ASSET_1162": [
+   "Tmavý kužel (roh)",
+   "misc"
+  ],
+  "ASSET_119": [
+   "Růžový bonbon",
+   null
+  ],
+  "ASSET_464": [
+   "Růžový bonbon",
+   null
+  ],
+  "ASSET_641": [
+   "Tyrkysový krystal / bonbon",
+   null
+  ],
+  "ASSET_123": [
+   "Oranžová kosťka / trumpetka",
+   "misc"
+  ],
+  "ASSET_226": [
+   "Oranžový papírek",
+   "misc"
+  ],
+  "ASSET_199": [
+   "Oranžová stužka",
+   "misc"
+  ],
+  "ASSET_541": [
+   "Fialový kámen",
+   "street"
+  ],
+  "ASSET_238": [
+   "Oranžový papírek",
+   "misc"
+  ],
+  "ASSET_124": [
+   "Oranžové střípky",
+   "misc"
+  ],
+  "ASSET_221": [
+   "Oranžové střípky",
+   "misc"
+  ],
+  "ASSET_180": [
+   "Otevřená krabice",
+   null
+  ],
+  "ASSET_173": [
+   "Modrá spací rohož (rolka)",
+   null
+  ],
+  "ASSET_1372": [
+   "Krabice zavřená",
+   null
+  ],
+  "ASSET_517": [
+   "Krabice zavřená",
+   null
+  ],
+  "ASSET_188": [
+   "Zelený odpadkový koš",
+   null
+  ],
+  "ASSET_1507": [
+   "Krabice zavřená",
+   null
+  ],
+  "ASSET_473": [
+   "Červená poštovní schránka na sloupku",
+   null
+  ],
+  "ASSET_257": [
+   "Žlutá přepravka",
+   null
+  ],
+  "ASSET_675": [
+   "Kelímek s pitím",
+   null
+  ],
+  "ASSET_1450": [
+   "Krabice zavřená",
+   null
+  ],
+  "ASSET_186": [
+   "Zelený koš s piktogramem",
+   null
+  ],
+  "ASSET_120": [
+   "Dřevěný tácek",
+   null
+  ],
+  "ASSET_1443": [
+   "Dřevěná lišta",
+   "misc"
+  ],
+  "ASSET_098": [
+   "Dřevěný tácek",
+   null
+  ],
+  "ASSET_121": [
+   "Krabice zavřená",
+   null
+  ],
+  "ASSET_187": [
+   "Zelený koš",
+   null
+  ],
+  "ASSET_310": [
+   "Zelená přepravka",
+   null
+  ],
+  "ASSET_189": [
+   "Modrá vanička",
+   null
+  ],
+  "ASSET_256": [
+   "Žlutá přepravka velká",
+   null
+  ],
+  "ASSET_1246": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_054": [
+   "Dopravní kužel",
+   null
+  ],
+  "ASSET_983": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_244": [
+   "Zelená přepravka",
+   null
+  ],
+  "ASSET_258": [
+   "Noha lavičky",
+   "railing"
+  ],
+  "ASSET_110": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_1081": [
+   "Zelený polštářek",
+   null
+  ],
+  "ASSET_1396": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_055": [
+   "Dopravní kužel",
+   null
+  ],
+  "ASSET_1395": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_309": [
+   "Zelená přepravka velká",
+   null
+  ],
+  "ASSET_109": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_1296": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_051": [
+   "Dopravní kužel",
+   null
+  ],
+  "ASSET_1481": [
+   "Krabice s nápisem",
+   null
+  ],
+  "ASSET_476": [
+   "Zelený polštářek",
+   null
+  ],
+  "ASSET_052": [
+   "Dopravní kužel",
+   null
+  ],
+  "ASSET_444": [
+   "Herní automat",
+   "big"
+  ],
+  "ASSET_242": [
+   "Zelená přepravka",
+   null
+  ],
+  "ASSET_1387": [
+   "Pneumatika",
+   "big"
+  ],
+  "ASSET_1530": [
+   "Zelený polštářek",
+   null
+  ],
+  "ASSET_222": [
+   "Svazek novin",
+   null
+  ],
+  "ASSET_313": [
+   "Zelený kelímek / koš",
+   null
+  ],
+  "ASSET_190": [
+   "Černá vanička",
+   null
+  ],
+  "ASSET_142": [
+   "Kartáč na podlahu",
+   null
+  ],
+  "ASSET_159": [
+   "Růžová houbička",
+   null
+  ],
+  "ASSET_023": [
+   "Rohožka vínová",
+   "street"
+  ],
+  "ASSET_586": [
+   "Svazek novin",
+   null
+  ],
+  "ASSET_103": [
+   "Hnědý kvádr (bedýnka)",
+   null
+  ],
+  "ASSET_141": [
+   "Kartáč na podlahu",
+   null
+  ],
+  "ASSET_223": [
+   "Svazek novin",
+   null
+  ],
+  "ASSET_423": [
+   "Hnědá kroucená ozdoba",
+   "misc"
+  ],
+  "ASSET_243": [
+   "Tyrkysový kbelík",
+   null
+  ],
+  "ASSET_1380": [
+   "Zelený kbelík",
+   null
+  ],
+  "ASSET_685": [
+   "Řídítka kola (díl)",
+   "misc"
+  ],
+  "ASSET_1537": [
+   "Měděný prstenec",
+   "misc"
+  ],
+  "ASSET_340": [
+   "Bílý šlapací díl / pedál",
+   "misc"
+  ],
+  "ASSET_126": [
+   "Dřevěná dlaždice",
+   "misc"
+  ],
+  "ASSET_430": [
+   "Hnědá kroucená ozdoba",
+   "misc"
+  ],
+  "ASSET_681": [
+   "Kulatá poštovní značka 〒",
+   "signs"
+  ],
+  "ASSET_1560": [
+   "Kuřecí stehno",
+   "food"
+  ],
+  "ASSET_478": [
+   "Dřevěná lišta",
+   "misc"
+  ],
+  "ASSET_731": [
+   "Desky / kniha",
+   "food"
+  ],
+  "ASSET_162": [
+   "Krabice malá",
+   null
+  ],
+  "ASSET_852": [
+   "Hnědý kvádr žebrovaný",
+   null
+  ],
+  "ASSET_297": [
+   "Zelený lví psík (socha)",
+   "big"
+  ],
+  "ASSET_163": [
+   "Krabice s potiskem",
+   null
+  ],
+  "ASSET_220": [
+   "Hnědá bedýnka",
+   null
+  ],
+  "ASSET_547": [
+   "Hnědý koš (pletený)",
+   null
+  ],
+  "ASSET_635": [
+   "Kokos / hnědý míček",
+   "food"
+  ],
+  "ASSET_598": [
+   "Časopis MIME",
+   "food"
+  ],
+  "ASSET_389": [
+   "Dřevěná lišta tmavá",
+   "misc"
+  ],
+  "ASSET_165": [
+   "Krabice s nápisem",
+   null
+  ],
+  "ASSET_638": [
+   "Hnědý kvádr",
+   null
+  ],
+  "ASSET_217": [
+   "Hnědá bedýnka",
+   null
+  ],
+  "ASSET_1508": [
+   "Černý válec (popelnice)",
+   null
+  ],
+  "ASSET_597": [
+   "Časopis MIME",
+   "food"
+  ],
+  "ASSET_595": [
+   "Barevný časopis",
+   "food"
+  ],
+  "ASSET_743": [
+   "Černý kvádr",
+   "misc"
+  ],
+  "ASSET_157": [
+   "Dřevěná lišta",
+   "misc"
+  ],
+  "ASSET_312": [
+   "Krabice s nápisem",
+   null
+  ],
+  "ASSET_108": [
+   "Rohožka vínová",
+   "street"
+  ],
+  "ASSET_219": [
+   "Hnědá bedýnka",
+   null
+  ],
+  "ASSET_493": [
+   "Červený plechový kryt",
+   "misc"
+  ],
+  "ASSET_540": [
+   "Rámeček (černý)",
+   "misc"
+  ],
+  "ASSET_1058": [
+   "Kryt lampy (kužel)",
+   "lights"
+  ],
+  "ASSET_311": [
+   "Krabice s nápisem",
+   null
+  ],
+  "ASSET_784": [
+   "Elektroměr / vypínač na zeď",
+   "ac"
+  ],
+  "ASSET_218": [
+   "Hnědá bedýnka",
+   null
+  ],
+  "ASSET_500": [
+   "Hnědý kvádr",
+   null
+  ],
+  "ASSET_524": [
+   "Řídítko s rukojetí (díl kola)",
+   "misc"
+  ],
+  "ASSET_506": [
+   "Černá miska / květináč",
+   "pots"
+  ],
+  "ASSET_492": [
+   "Červený plechový kryt",
+   "misc"
+  ],
+  "ASSET_049": [
+   "Zelená figurka s vlasy",
+   "big"
+  ],
+  "ASSET_932": [
+   "Hnědý kvádr",
+   null
+  ],
+  "ASSET_1506": [
+   "Láhev limonády (ležící)",
+   "food"
+  ],
+  "ASSET_308": [
+   "Láhev limonády (ležící)",
+   "food"
+  ],
+  "ASSET_625": [
+   "Sedlo kola",
+   "misc"
+  ],
+  "ASSET_632": [
+   "Neviditelný drobek",
+   "misc"
+  ],
+  "ASSET_085": [
+   "Tramvaj (celá)",
+   null
+  ],
+  "ASSET_1499": [
+   "Kočka štěstí Maneki-neko",
+   null
+  ],
+  "ASSET_1191": [
+   "Lavička / deska",
+   "railing"
+  ],
+  "ASSET_895": [
+   "Bedna s nápisem 理容室",
+   "boxes"
+  ],
+  "ASSET_264": [
+   "Dřevěná bedna",
+   "boxes"
+  ],
+  "ASSET_158": [
+   "Poštovní schránka červená",
+   null
+  ],
+  "ASSET_164": [
+   "Poštovní schránka červená",
+   null
+  ],
+  "COMBO_BIKE_1": [
+   "Kolo tyrkysové s košíkem",
+   null
+  ],
+  "COMBO_BIKE_2": [
+   "Kolo červené",
+   null
+  ],
+  "ASSET_395": [
+   "Dřevěná lavice (deska)",
+   "railing"
+  ],
+  "ASSET_1056": [
+   "Pneumatika velká (stojící)",
+   null
+  ],
+  "ASSET_1378": [
+   "Velká otevřená krabice",
+   "boxes"
+  ],
+  "ASSET_1282": [
+   "Zelená deka / rolka",
+   "boxes"
+  ],
+  "ASSET_1283": [
+   "Zelená deka / rolka",
+   "boxes"
+  ],
+  "ASSET_028": [
+   "Podklad ulice (celý originál)",
+   null
+  ],
+  "ASSET_1066": [
+   "Špína na zdi (svislá)",
+   "grime"
+  ],
+  "ASSET_328": [
+   "Dřevěné schody",
+   null
+  ],
+  "ASSET_1367": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_1379": [
+   "Kaluž",
+   null
+  ],
+  "ASSET_1513": [
+   "Kaluž s nečistotou",
+   null
+  ],
+  "ASSET_1314": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_1524": [
+   "Prasklina v zemi",
+   null
+  ],
+  "ASSET_1305": [
+   "Špína v rohu zdi",
+   "grime"
+  ],
+  "ASSET_081": [
+   "Obrys čtverce na zemi (značka)",
+   null
+  ],
+  "ASSET_1226": [
+   "Špína kolem dveří",
+   "grime"
+  ],
+  "ASSET_1381": [
+   "Kaluž s nečistotou",
+   null
+  ],
+  "ASSET_1321": [
+   "Špína na zdi (svislá)",
+   "grime"
+  ],
+  "ASSET_1309": [
+   "Prasklina v zemi",
+   null
+  ],
+  "ASSET_047": [
+   "Asfaltová záplata",
+   null
+  ],
+  "ASSET_1360": [
+   "Špína na zdi (svislá)",
+   "grime"
+  ],
+  "ASSET_032": [
+   "Bílá šipka na zemi (díl)",
+   null
+  ],
+  "ASSET_1352": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_033": [
+   "Bílá šipka na zemi (díl)",
+   null
+  ],
+  "ASSET_371": [
+   "Stékající špína (široká)",
+   "grime"
+  ],
+  "ASSET_1025": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_041": [
+   "Asfaltová záplata lomená",
+   null
+  ],
+  "ASSET_213": [
+   "Asfaltová záplata",
+   null
+  ],
+  "ASSET_1512": [
+   "Kaluž s nečistotou",
+   null
+  ],
+  "ASSET_854": [
+   "Špína kolem okna",
+   "grime"
+  ],
+  "ASSET_832": [
+   "Špína kolem okna",
+   "grime"
+  ],
+  "ASSET_064": [
+   "Asfaltová deska",
+   null
+  ],
+  "ASSET_1218": [
+   "Stékající špína",
+   "grime"
+  ],
+  "ASSET_1258": [
+   "Stékající špína (široká)",
+   "grime"
+  ],
+  "ASSET_1165": [
+   "Stékající špína",
+   "grime"
+  ],
+  "ASSET_1063": [
+   "Prasklina ve zdi dlouhá",
+   "grime"
+  ],
+  "ASSET_216": [
+   "Asfaltová záplata",
+   null
+  ],
+  "ASSET_1060": [
+   "Špína kolem okna",
+   "grime"
+  ],
+  "ASSET_209": [
+   "Písková skvrna",
+   null
+  ],
+  "ASSET_215": [
+   "Písková skvrna úzká",
+   null
+  ],
+  "ASSET_1241": [
+   "Stékající špína",
+   "grime"
+  ],
+  "ASSET_785": [
+   "Stékající špína",
+   "grime"
+  ],
+  "ASSET_1209": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_046": [
+   "Asfaltová záplata",
+   null
+  ],
+  "ASSET_249": [
+   "Písková skvrna úzká",
+   null
+  ],
+  "ASSET_822": [
+   "Stékající špína s cákancem",
+   "grime"
+  ],
+  "ASSET_034": [
+   "Bílá šipka na zemi (díl)",
+   null
+  ],
+  "ASSET_036": [
+   "Tečkovaná čára na zemi",
+   null
+  ],
+  "ASSET_040": [
+   "Asfaltová deska",
+   null
+  ],
+  "ASSET_248": [
+   "Písková skvrna malá",
+   null
+  ],
+  "ASSET_066": [
+   "Nápis na silnici (bílý znak)",
+   null
+  ],
+  "ASSET_748": [
+   "Špína na zdi (svislá)",
+   "grime"
+  ],
+  "ASSET_067": [
+   "Nápis na silnici (bílý znak)",
+   null
+  ],
+  "ASSET_1217": [
+   "Stékající špína (široká)",
+   "grime"
+  ],
+  "ASSET_029": [
+   "Bílá čára na silnici",
+   null
+  ],
+  "ASSET_1257": [
+   "Stékající špína (široká)",
+   "grime"
+  ],
+  "ASSET_208": [
+   "Písková skvrna",
+   null
+  ],
+  "ASSET_233": [
+   "Kanálový poklop s obrázkem",
+   null
+  ],
+  "ASSET_065": [
+   "Nápis na silnici (bílý znak)",
+   null
+  ],
+  "ASSET_1222": [
+   "Stékající špína (široká)",
+   "grime"
+  ],
+  "ASSET_039": [
+   "Asfaltová deska",
+   null
+  ],
+  "ASSET_056": [
+   "Tmavý obrubník oblý",
+   null
+  ],
+  "ASSET_063": [
+   "Asfaltová deska",
+   null
+  ],
+  "ASSET_210": [
+   "Písková skvrna",
+   null
+  ],
+  "ASSET_1479": [
+   "Prasklina v zemi",
+   null
+  ],
+  "ASSET_1397": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_060": [
+   "Tmavý stín / šmouha",
+   null
+  ],
+  "ASSET_057": [
+   "Tmavý stín / šmouha",
+   null
+  ],
+  "ASSET_174": [
+   "Kanálový poklop s obrázkem",
+   null
+  ],
+  "ASSET_1193": [
+   "Stékající špína",
+   "grime"
+  ],
+  "ASSET_095": [
+   "Značka kola na silnici",
+   null
+  ],
+  "ASSET_117": [
+   "Asfaltová deska",
+   null
+  ],
+  "ASSET_035": [
+   "Asfaltová deska s výřezem",
+   null
+  ],
+  "ASSET_1195": [
+   "Prasklina ve zdi",
+   "grime"
+  ],
+  "ASSET_211": [
+   "Písková skvrna úzká",
+   null
+  ],
+  "ASSET_246": [
+   "Písková skvrna",
+   null
+  ],
+  "ASSET_097": [
+   "Žlutý čtverec na zemi (značka)",
+   null
+  ],
+  "ASSET_181": [
+   "Černá díra / stín",
+   "misc"
+  ],
+  "ASSET_183": [
+   "Černá díra / stín",
+   "misc"
+  ],
+  "ASSET_042": [
+   "Prasklina v zemi",
+   null
+  ],
+  "ASSET_182": [
+   "Černá díra / stín",
+   "misc"
+  ],
+  "ASSET_251": [
+   "Písková skvrna",
+   null
+  ],
+  "ASSET_077": [
+   "Bílý nápis na silnici (díl)",
+   null
+  ],
+  "ASSET_080": [
+   "Bílý nápis na silnici (díl)",
+   null
+  ],
+  "ASSET_074": [
+   "Bílý nápis na silnici (díl)",
+   null
+  ],
+  "ASSET_076": [
+   "Bílý nápis na silnici (díl)",
+   null
+  ],
+  "ASSET_079": [
+   "Bílá skvrna na silnici",
+   null
+  ],
+  "ASSET_078": [
+   "Bílá skvrna na silnici",
+   null
+  ],
+  "ASSET_856": [
+   "Asfaltová záplata malá",
+   null
+  ]
+ }
+}
