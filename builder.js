@@ -1334,7 +1334,7 @@ function touchText(t){
   return t.split('·').map(x=>x.trim()).filter(x=>!/^(Esc|R\/Q\/E|R =|R\/Q|pravé tlačítko|Shift|M =|D =|G =|F =|H =)/.test(x)).join(' · ')
     .replace(/klik = položit/g,'ťukni = náhled, ✓ = položit').replace(/kliknout|klikni/g,'ťukni').replace(/klik/g,'ťuknutí')
     .replace(/táhni myší|tahem myši|tahem levým tlačítkem/g,'táhni prstem').replace(/najeď myší \/ prstem|najeď myší|Najeď myší/g,'ťukni')
-    .replace(/míři na/g,'ťukni na').replace(/ vlevo/g,' dole');
+    .replace(/Ctrl\+Shift\+Z/g,'↷ Znovu').replace(/Ctrl\+Z/g,'↶ Zpět').replace(/míři na/g,'ťukni na').replace(/ vlevo/g,' dole');
 }
 function hud(t){ $('hud').textContent=TOUCH_UI?touchText(t):t; }
 function initInput(){
